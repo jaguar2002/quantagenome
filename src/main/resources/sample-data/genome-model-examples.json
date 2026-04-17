@@ -1,0 +1,21 @@
+{
+  "reference_sequence": "ACGTACGTACGTGATTACAACCGGTT",
+  "samples": [
+    {
+        "sample_id":"sample-001",
+        "observed_sequence": "ACGTTCGTACGTGATTACATCCGGTT"
+    },
+    {
+      "sample_id": "sample-002",
+      "observed_sequence": "ACGTACGTACGTGATTACAACCGGTT"
+    },
+    {
+      "sample_id": "sample-003",
+      "observed_sequence": "ACGTACGTACGTTTGACAACCGGTT"
+    },
+    {
+      "sample_id": "sample-004",
+      "observed_sequence": "ACGTTCGTACGTTTGACATCCGGTT"
+    }
+  ]
+}
